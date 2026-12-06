@@ -22,7 +22,7 @@ export const site = {
 export type FAQ = { question: string; answer: string };
 export type Page = {
   slug: string; title: string; nav?: string; description: string; eyebrow?: string;
-  intro: string; sections: { title: string; body: string[]; bullets?: string[] }[];
+  intro: string; sections: { title: string; body?: string[]; bullets?: string[] }[];
   faqs?: FAQ[]; image?: string; imageAlt?: string; seoTitle?: string; seoDescription?: string;
 };
 
